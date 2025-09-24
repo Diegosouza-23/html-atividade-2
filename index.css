@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #e9e7ff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div{
+    width: 350px;    
+}
+img{
+    width: 100%;
+
+
+}
+.conteudo{
+    background-color: #ffffff;
+    padding: 40px;
+}
+
