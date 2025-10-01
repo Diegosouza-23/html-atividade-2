@@ -18,11 +18,23 @@ div{
 }
 img{
     width: 100%;
-
+    display: block;
+}
+h1{
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 10px;
 
 }
 .conteudo{
     background-color: #ffffff;
     padding: 40px;
+
 }
 
+p{
+    text-align: center;
+    margin-bottom: 20px;
+    columns: #00000080;
+
+}
